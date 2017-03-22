@@ -1,2 +1,3 @@
-- Editor Types
-- Toolbar
+### Editor Types
+
+### Toolbar
