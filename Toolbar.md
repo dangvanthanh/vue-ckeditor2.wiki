@@ -21,5 +21,37 @@ config.toolbar = [
 
 ## How to add custom toolbar
 
+First at all, you need need to upload content of plugin to website
+
+```js
+ckeditor/plugins/custom_plugin
+```
+
+then you configure ckeditor with vue-ckeditor
+
 ```vue
+<template>
+  <div class="app">
+    <ckeditor v-model="content" :config="config"></ckeditor>
+  </div>
+</template>
+
+<script>
+import Ckeditor from 'vue-ckeditor2'
+
+export default {
+  data () {
+    return {
+      content: '',
+      config: {
+        toolbar: [[ 'Bold', 'Italic', 'Underline', 'Strike', 'Subscript', 'Superscript', 'Custom Button' ]],
+        height: 300,
+        customConfig: '/ckeditor/custom_config.js',
+        extraPlugins: 'custom_plugin'
+      }
+    }
+  },
+  components: { Ckeditor }
+}
+</script>
 ```
