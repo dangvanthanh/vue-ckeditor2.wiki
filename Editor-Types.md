@@ -1,12 +1,10 @@
-## Editor Types
-
-#### Classic Editor
+## Classic Editor
 
 ```vue
 <ckeditor v-model="content" :config="config"></ckeditor>
 ```
 
-#### Inline Editor 
+## Inline Editor 
 
 ```vue
 <ckeditor v-model="content" :config="config" types="inline"></ckeditor>
