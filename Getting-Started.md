@@ -12,7 +12,9 @@ or
 <script src="/path/to/ckeditor.js"></script>
 ```
 
-### .vue Component 
+### .vue Component
+
+#### Single CKEditor
 
 ```vue
 <template>
@@ -33,6 +35,39 @@ export default {
           [ 'Bold', 'Italic', 'Underline', 'Strike', 'Subscript', 'Superscript' ]
         ],
         height: 300
+      }
+    }
+  },
+  components: { Ckeditor }
+}
+</script>
+```
+
+#### Multi CKEDITOR
+
+```vue
+<template>
+  <div class="app">
+    <ckeditor v-model="contentA" types="inline" :config="configA"></ckeditor>
+    <ckeditor v-model="contentB" :config="configB"></ckeditor>
+  </div>
+</template>
+
+<script>
+import Ckeditor from 'vue-ckeditor2'
+
+export default {
+  data () {
+    return {
+      contentA: '',
+      configA: {
+        toolbar: [[ 'Bold' ]],
+        height: 300
+      },
+      contentB: '',
+      configB: {
+        toolbar: [[ 'Italic' ]],
+        height: 150
       }
     }
   },
