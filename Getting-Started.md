@@ -12,7 +12,7 @@ or
 <script src="/path/to/ckeditor.js"></script>
 ```
 
-### .vue Single 
+### .vue Component 
 
 ```vue
 <template>
