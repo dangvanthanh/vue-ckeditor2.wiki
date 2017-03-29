@@ -2,4 +2,4 @@
 - [Getting Started](https://github.com/dangvanthanh/vue-ckeditor2/wiki/Getting-Started)
 - [Features](https://github.com/dangvanthanh/vue-ckeditor2/wiki/Features)
    * [Editor Types](https://github.com/dangvanthanh/vue-ckeditor2/wiki/Features#editor-types)
-   * [Toolbar](https://github.com/dangvanthanh/vue-ckeditor2/wiki/Features#toolbar)
+   * [Toolbar](https://github.com/dangvanthanh/vue-ckeditor2/wiki/Toolbar)
