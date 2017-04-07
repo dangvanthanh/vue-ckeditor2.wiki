@@ -43,7 +43,7 @@ export default {
 </script>
 ```
 
-#### Multi CKEDITOR
+#### Multi CKEditor
 
 ```vue
 <template>
