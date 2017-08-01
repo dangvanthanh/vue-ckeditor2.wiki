@@ -19,7 +19,12 @@ or
 ```vue
 <template>
   <div class="app">
-    <ckeditor v-model="content" :config="config" @blur="onBlur($event)" @focus="onFocus($event)"></ckeditor>
+    <ckeditor 
+      v-model="content" 
+      :config="config" 
+      @blur="onBlur($event)" 
+      @focus="onFocus($event)">
+    </ckeditor>
   </div>
 </template>
 
@@ -56,8 +61,17 @@ export default {
 ```vue
 <template>
   <div class="app">
-    <ckeditor v-model="contentA" types="inline" :config="configA"></ckeditor>
-    <ckeditor v-model="contentB" :config="configB" @blur="onBlur($event)" @focus="onFocus($event)"></ckeditor>
+    <ckeditor 
+      v-model="contentA" 
+      types="inline" 
+      :config="configA">
+    </ckeditor>
+    <ckeditor 
+      v-model="contentB" 
+      :config="configB" 
+      @blur="onBlur($event)" 
+      @focus="onFocus($event)">
+    </ckeditor>
   </div>
 </template>
 
