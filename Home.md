@@ -1,4 +1,4 @@
-vue-ckeditor is editor built with [vue](http://vuejs.org/) and [ckeditor](http://ckeditor.com/).
+vue-ckeditor is editor built with [vue](http://vuejs.org/) and [ckeditor 4](http://ckeditor.com/cke4/).
 
 ### Table of Contents
 
